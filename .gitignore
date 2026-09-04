@@ -1,0 +1,10 @@
+build/
+run/
+.gradle/
+.idea/
+*.iml
+out/
+logs/
+eclipse/
+bin/
+libs/*.jar
