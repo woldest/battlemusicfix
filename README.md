@@ -88,8 +88,24 @@ Then:
 
 Output lands in `build/libs/`.
 
+## Related
+
+Part of a small set of Forge 1.20.1 mixin/coremod fixes for the same
+modpack, published the same way (AI-assisted, decompiled-read, human
+build+verify):
+
+- [travelfix-cataclysm-compat](http://localhost:3300/Illya_Chepehin/travelfix-cataclysm-compat) — T.O Magic 'n Extras vs Cataclysm 3.17+ API breakage
+- [bsm-epicfight-compat](http://localhost:3300/Illya_Chepehin/bsm-epicfight-compat) — Epic Fight - Better Skill Menu vs modern Epic Fight
+
 ## License
 
 MIT (this repository's own code). Battle Music is CC-BY-4.0; ReactiveMusic
 has its own license — check their pages before redistributing anything
 beyond this patch.
+
+## How this was made
+
+This mod's code was written with AI assistance (an agentic coding
+workflow) from a decompiled read of both jars, then built, deployed, and
+verified in-game by a human before being published here. If something
+doesn't work as described, please open an issue.
