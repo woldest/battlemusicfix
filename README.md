@@ -94,8 +94,8 @@ Part of a small set of Forge 1.20.1 mixin/coremod fixes for the same
 modpack, published the same way (AI-assisted, decompiled-read, human
 build+verify):
 
-- [travelfix-cataclysm-compat](http://localhost:3300/Illya_Chepehin/travelfix-cataclysm-compat) — T.O Magic 'n Extras vs Cataclysm 3.17+ API breakage
-- [bsm-epicfight-compat](http://localhost:3300/Illya_Chepehin/bsm-epicfight-compat) — Epic Fight - Better Skill Menu vs modern Epic Fight
+- [travelfix-cataclysm-compat](https://github.com/woldest/travelfix-cataclysm-compat) — T.O Magic 'n Extras vs Cataclysm 3.17+ API breakage
+- [bsm-epicfight-compat](https://github.com/woldest/bsm-epicfight-compat) — Epic Fight - Better Skill Menu vs modern Epic Fight
 
 ## License
 
